@@ -15,3 +15,20 @@ cd ~/linux-pam/modules
 
 ln -svf ~/pam_useradd .
 ```
+
+2) Configure:
+
+- Add `modules/pam_useradd/Makefile`, to `AC_CONFIG_FILES` in `configure.ac`
+
+- Add `pam_useradd`, to `SUBDIRS` in `modules/Makefile.am`
+
+```terminal
+./autogen.sh
+./configure --disable-regenerate-docu --disable-nls
+```
+
+3) Compile:
+
+```terminal
+make
+```
