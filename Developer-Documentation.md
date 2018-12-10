@@ -11,7 +11,7 @@ cd ~/pam_useradd
 
 git checkout feature-complete-rewrite
 
-cd ~linux-pam/modules
+cd ~/linux-pam/modules
 
 ln -svf ~/pam_useradd .
 ```
