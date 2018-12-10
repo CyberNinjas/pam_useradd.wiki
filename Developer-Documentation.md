@@ -29,4 +29,8 @@ git checkout feature-complete-rewrite
 
 ```terminal
 make
+
+make check
+
+make distcheck
 ```
