@@ -24,7 +24,7 @@ ln -svf ~/pam_useradd .
 
 ```terminal
 ./autogen.sh
-./configure --disable-regenerate-docu --disable-nls
+./configure --disable-regenerate-docu --disable-nls # disable XML documentation or international language support
 ```
 
 3) Compile:
